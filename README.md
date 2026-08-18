@@ -1,2 +1,19 @@
-A sample command-line application with an entrypoint in `bin/`, library code
-in `lib/`, and example unit test in `test/`.
+🎬 تمرين بسيط من منصة هاش بلس طبقت فيه أساسيات البرمجة في Dart
+برنامج يحاكي حجز تذاكر السينما:
+
+✅ يتحقق من العمر
+✅ اختيار نوع التذكرة
+✅ حساب السعر
+✅ طباعة الفاتورة
+المفاهيم اللي تتعلمها
+Variables (المتغيرات)
+User Input (الإدخال)
+if/else (الشروط)
+switch (الخيارات)
+Arithmetic (العمليات الحسابية)
+Ternary Operator (الاختيار السريع)
+التذاكر والأسعار
+النوع السعر
+VIP 75 ريال
+IMAX 60 ريال
+Standard 40 ريال
